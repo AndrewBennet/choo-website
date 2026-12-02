@@ -345,7 +345,10 @@ section { padding: 84px 0; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .credits li { color: #c9d1e8; }
 .credits b { color: #fff; }
-.footer-bottom { margin-top: 36px; padding-top: 20px; border-top: 1px solid rgb(255 255 255 / .12); color: #aab4d2; display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+.footer-bottom { margin-top: 36px; align-items: center; padding-top: 20px; border-top: 1px solid rgb(255 255 255 / .12); color: #aab4d2; display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+
+.site-footer .social { display: inline-flex; vertical-align: middle; padding: 4px; margin: -4px; border-radius: 6px; }
+.site-footer .social:hover { color: #fff; }
 
 /* ---------- Text pages (privacy, support) ---------- */
 .page-hero { padding: 56px 0 24px; background: linear-gradient(180deg, var(--sky-top), var(--bg)); }
