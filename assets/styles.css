@@ -349,6 +349,7 @@ section { padding: 84px 0; }
 
 .site-footer .social { display: inline-flex; vertical-align: middle; padding: 4px; margin: -4px; border-radius: 6px; }
 .site-footer .social:hover { color: #fff; }
+.site-footer .social + .social { margin-left: 8px; }
 
 /* ---------- Text pages (privacy, support) ---------- */
 .page-hero { padding: 56px 0 24px; background: linear-gradient(180deg, var(--sky-top), var(--bg)); }
