@@ -3,7 +3,7 @@ title: "Choo is here: never miss the next train past your bridge"
 summary: "I built Choo so my toddler and I would know when the next train was coming past our bridge. Here’s what it does, and how it works it out."
 ---
 
-Hello, and welcome to the Choo blog. Choo is now on the [App Store](https://apps.apple.com/gb/app/choo-live-train-tracker/id6828141748) for iPhone.
+Hello, and welcome to the Choo blog. Choo is now on the [App Store](https://apps.apple.com/gb/app/apple-store/id6828141748?pt=95943445&ct=blog&mt=8) for iPhone.
 
 ## Why I made it
 
