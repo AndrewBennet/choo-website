@@ -135,7 +135,7 @@ These timings also help Choo refine an approximation of where the signals sit al
 
 ## 5. What kind of train?
 
-Knowing when a train is coming is half the fun. The other half is knowing what it is. Using the **[PTAC](https://raildata.org.uk/)** feed, Choo shows which units make up each train, with a photo from Wikipedia, its spotter nickname, the unit numbers and how many carriages it has.
+Knowing when a train is coming is half the fun. The other half is knowing what it is. Using the **[PTAC](https://raildata.org.uk/dashboard/dataProduct/P-3a2ccb58-e1f9-416b-a40e-0614d0269ecf/overview)** feed, Choo shows which units make up each train, with a photo from Wikipedia, its spotter nickname, the unit numbers and how many carriages it has.
 
 ### Special trains
 
