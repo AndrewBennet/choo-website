@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="A sketch map: the railway curves north between the two stations. Measured along the track, your spot is 30% of the way; measured along a straight line between the stations, it looks only 22% of the way.">
+<style>
+text{font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif;fill:#14213d}
+.soft{fill:#46526f}.small{font-size:13px}.label{font-size:15px}.bold{font-weight:700}
+.track{stroke:#69728a;stroke-width:5;fill:none;stroke-linecap:round}
+.thin{stroke:#69728a;stroke-width:1.5;fill:none}
+.dash{stroke:#46526f;stroke-width:1.5;fill:none;stroke-dasharray:5 5}
+.stop{fill:#14213d}.ring{fill:#fffbef;stroke:#178553;stroke-width:3}
+.go{fill:#178553}.gol{stroke:#178553;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pin{fill:#e2690a}.pinl{stroke:#e2690a;stroke-width:2;stroke-dasharray:4 4;fill:none}
+.red{fill:#d6342c}.green{fill:#22a35a}.post{stroke:#14213d;stroke-width:3}
+.train{fill:#178553}.traintext{fill:#ffffff;font-weight:700;font-size:13px}
+.berth{fill:#14213d;fill-opacity:.05;stroke:none}
+@media (prefers-color-scheme:dark){text{fill:#f6f1e1}.soft{fill:#b8c1da}.track,.thin{stroke:#8d97b3}.dash{stroke:#b8c1da}.stop{fill:#f6f1e1}.ring{fill:#0b1530;stroke:#63d89e}.go{fill:#63d89e}.gol{stroke:#63d89e}.pin{fill:#ffa24d}.pinl{stroke:#ffa24d}.post{stroke:#f6f1e1}.train{fill:#1b8f5a}.berth{fill:#f6f1e1}}
+.land{fill:#eef2e4}.water{stroke:#a7d5f2;stroke-width:16;fill:none;stroke-linecap:round}.road{stroke:#ffffff;stroke-width:7;fill:none;stroke-linecap:round}.roadedge{stroke:#dcd6c4;stroke-width:9;fill:none;stroke-linecap:round}.trackmap{stroke:#69728a;stroke-width:5;fill:none;stroke-linecap:round}.crow{stroke:#e2690a;stroke-width:2.5;stroke-dasharray:7 6;fill:none}.along{stroke:#178553;stroke-width:6;fill:none;stroke-linecap:round}.foot{stroke:#e2690a;stroke-width:1.5;stroke-dasharray:3 4;fill:none}.orange{fill:#c45a08}.greentext{fill:#178553}@media (prefers-color-scheme:dark){.land{fill:#16244a}.water{stroke:#2c5f8a}.road{stroke:#26365f}.roadedge{stroke:#1d2c52}.trackmap{stroke:#8d97b3}.crow{stroke:#ffa24d}.along{stroke:#63d89e}.foot{stroke:#ffa24d}.orange{fill:#ffa24d}.greentext{fill:#63d89e}}/* Drawn narrow, as on a phone (an SVG shown as an image measures its own width): bigger text */
+@media (max-width:520px){.small{font-size:21px}.label{font-size:22px}.traintext{font-size:19px}}
+</style>
+<rect class="land" x="0" y="0" width="680" height="330" rx="18"/>
+<path class="water" d="M-10 300 C120 280 220 310 330 292 S560 270 690 300"/>
+<path class="roadedge" d="M300 0 C290 90 330 180 300 330"/><path class="road" d="M300 0 C290 90 330 180 300 330"/>
+<path class="roadedge" d="M0 170 C150 160 470 190 680 160"/><path class="road" d="M0 170 C150 160 470 190 680 160"/>
+<path class="trackmap" d="M80 250 C80 60 330 40 380 150 C420 240 560 250 610 235"/>
+<path class="along" pathLength="100" stroke-dasharray="30 100" d="M80 250 C80 60 330 40 380 150 C420 240 560 250 610 235"/>
+<path class="crow" d="M80 250 L610 235"/><path class="crow" style="stroke-dasharray:none;stroke-width:5" d="M80 250 L197 247"/>
+<path class="foot" d="M190 93 L197 247"/>
+<circle class="stop" cx="80" cy="250" r="9"/><circle class="stop" cx="610" cy="235" r="9"/>
+<text class="label bold" x="80" y="282" text-anchor="middle">Tilehurst</text>
+<text class="label bold" x="610" y="267" text-anchor="middle">Pangbourne</text>
+<g transform="translate(190 87) scale(.85)"><path class="pin" d="M0 0 c-7 -9 -11 -14 -11 -20 a11 11 0 0 1 22 0 c0 6 -4 11 -11 20z"/><circle cx="0" cy="-20" r="4" fill="#fff"/></g>
+<text class="label" x="208" y="72">you</text>
+<text class="label bold greentext" x="105" y="48">along the track: 30% of the way</text>
+<text class="label bold orange" x="230" y="226">straight line: only 22%</text>
+<text class="small soft" x="664" y="22" text-anchor="end">sketch, not to scale</text>
+</svg>

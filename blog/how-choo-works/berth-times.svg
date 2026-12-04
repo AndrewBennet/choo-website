@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" role="img" aria-label="Berths 1774, 1766, 1762, 1758 and 1752 lead to Tilehurst. Each has a typical time from there to Tilehurst: 2:10, 1:40, 1:15, 0:40 and 0:10. A train moving into 1762 is expected at Tilehurst about 1 minute 15 seconds later.">
+<style>
+text{font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif;fill:#14213d}
+.soft{fill:#46526f}.small{font-size:13px}.label{font-size:15px}.bold{font-weight:700}
+.track{stroke:#69728a;stroke-width:5;fill:none;stroke-linecap:round}
+.thin{stroke:#69728a;stroke-width:1.5;fill:none}
+.dash{stroke:#46526f;stroke-width:1.5;fill:none;stroke-dasharray:5 5}
+.stop{fill:#14213d}.ring{fill:#fffbef;stroke:#178553;stroke-width:3}
+.go{fill:#178553}.gol{stroke:#178553;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pin{fill:#e2690a}.pinl{stroke:#e2690a;stroke-width:2;stroke-dasharray:4 4;fill:none}
+.red{fill:#d6342c}.green{fill:#22a35a}.post{stroke:#14213d;stroke-width:3}
+.train{fill:#178553}.traintext{fill:#ffffff;font-weight:700;font-size:13px}
+.berth{fill:#14213d;fill-opacity:.05;stroke:none}
+@media (prefers-color-scheme:dark){text{fill:#f6f1e1}.soft{fill:#b8c1da}.track,.thin{stroke:#8d97b3}.dash{stroke:#b8c1da}.stop{fill:#f6f1e1}.ring{fill:#0b1530;stroke:#63d89e}.go{fill:#63d89e}.gol{stroke:#63d89e}.pin{fill:#ffa24d}.pinl{stroke:#ffa24d}.post{stroke:#f6f1e1}.train{fill:#1b8f5a}.berth{fill:#f6f1e1}}
+/* Drawn narrow, as on a phone (an SVG shown as an image measures its own width): bigger text */
+@media (max-width:520px){.small{font-size:21px}.label{font-size:22px}.traintext{font-size:19px}}
+</style>
+<path class="track" d="M20 100 H630"/>
+<path class="thin" d="M20 88 V112 M130 88 V112 M240 88 V112 M350 88 V112 M460 88 V112 M570 88 V112"/>
+<circle class="stop" cx="630" cy="100" r="10"/>
+<text class="label bold" x="630" y="70" text-anchor="middle">Tilehurst</text>
+<text class="small soft" x="75" y="78" text-anchor="middle">1774</text><text class="small soft" x="185" y="78" text-anchor="middle">1766</text><text class="small soft" x="295" y="78" text-anchor="middle">1762</text><text class="small soft" x="405" y="78" text-anchor="middle">1758</text><text class="small soft" x="515" y="78" text-anchor="middle">1752</text>
+<text class="label bold" x="75" y="140" text-anchor="middle">2:10</text><text class="label bold" x="185" y="140" text-anchor="middle">1:40</text><text class="label bold" x="295" y="140" text-anchor="middle">1:15</text><text class="label bold" x="405" y="140" text-anchor="middle">0:40</text><text class="label bold" x="515" y="140" text-anchor="middle">0:10</text>
+<text class="small soft" x="20" y="164">typical time from each berth to Tilehurst, learned from earlier trains</text>
+<rect class="train" x="255" y="89" width="80" height="22" rx="6"/>
+<text class="traintext" x="295" y="105" text-anchor="middle">2U44 ▶</text>
+<path class="gol" d="M295 180 V196"/>
+<text class="label" x="295" y="216" text-anchor="middle">moves into 1762 at 12:00:00, so due at Tilehurst about 12:01:15</text>
+<text class="small soft" x="660" y="30" text-anchor="end">times for illustration</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 252" role="img" aria-label="Signals divide the line into sections called berths: 1762, 1758 and 1752. Train 2U44 has just passed the signal at the start of 1752, so its label moves from 1758 to 1752.">
+<style>
+text{font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif;fill:#14213d}
+.soft{fill:#46526f}.small{font-size:13px}.label{font-size:15px}.bold{font-weight:700}
+.track{stroke:#69728a;stroke-width:5;fill:none;stroke-linecap:round}
+.thin{stroke:#69728a;stroke-width:1.5;fill:none}
+.dash{stroke:#46526f;stroke-width:1.5;fill:none;stroke-dasharray:5 5}
+.stop{fill:#14213d}.ring{fill:#fffbef;stroke:#178553;stroke-width:3}
+.go{fill:#178553}.gol{stroke:#178553;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pin{fill:#e2690a}.pinl{stroke:#e2690a;stroke-width:2;stroke-dasharray:4 4;fill:none}
+.red{fill:#d6342c}.yellow{fill:#f2b81b}.green{fill:#22a35a}.post{stroke:#14213d;stroke-width:3}
+.train{fill:#178553}.traintext{fill:#ffffff;font-weight:700;font-size:13px}
+.berth{fill:#14213d;fill-opacity:.05;stroke:none}
+@media (prefers-color-scheme:dark){text{fill:#f6f1e1}.soft{fill:#b8c1da}.track,.thin{stroke:#8d97b3}.dash{stroke:#b8c1da}.stop{fill:#f6f1e1}.ring{fill:#0b1530;stroke:#63d89e}.go{fill:#63d89e}.gol{stroke:#63d89e}.pin{fill:#ffa24d}.pinl{stroke:#ffa24d}.post{stroke:#f6f1e1}.train{fill:#1b8f5a}.berth{fill:#f6f1e1}}
+/* Drawn narrow, as on a phone (an SVG shown as an image measures its own width): bigger text */
+@media (max-width:520px){.small{font-size:21px}.label{font-size:22px}.traintext{font-size:19px}.moves{transform:translate(0,20px)}}
+</style>
+<rect class="berth" x="100" y="128" width="180" height="24"/><rect class="berth" x="460" y="128" width="180" height="24"/>
+<path class="track" d="M30 140 H660"/>
+<g><path class="post" d="M100 140 V80"/><circle class="yellow" cx="100" cy="50" r="9"/><circle class="yellow" cx="100" cy="71" r="9"/></g>
+<g><path class="post" d="M280 140 V70"/><circle class="yellow" cx="280" cy="62" r="9"/></g>
+<g><path class="post" d="M460 140 V70"/><circle class="red" cx="460" cy="62" r="9"/></g>
+<g><path class="post" d="M640 140 V70"/><circle class="green" cx="640" cy="62" r="9"/></g>
+<text class="small soft" x="100" y="30" text-anchor="middle">signal</text><text class="small soft" x="280" y="40" text-anchor="middle">signal</text><text class="small soft" x="460" y="40" text-anchor="middle">signal</text><text class="small soft" x="640" y="40" text-anchor="middle">signal</text>
+<rect class="train" x="472" y="120" width="96" height="22" rx="6"/>
+<text class="traintext" x="520" y="136" text-anchor="middle">2U44 ▶</text>
+<text class="label bold" x="190" y="180" text-anchor="middle">berth 1762</text>
+<text class="label bold" x="370" y="180" text-anchor="middle">berth 1758</text>
+<text class="label bold" x="550" y="180" text-anchor="middle">berth 1752</text>
+<path class="gol" d="M370 196 C400 220 520 220 545 198"/><path class="go" d="M550 193.6 L544 207 L536 197.8z"/>
+<text class="small soft moves" x="455" y="226" text-anchor="middle">2U44 moves from 1758 to 1752</text>
+</svg>

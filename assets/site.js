@@ -107,6 +107,34 @@
     dark.addEventListener?.('change', () => clips.forEach((v) => { if (v.dataset.loaded) { delete v.dataset.loaded; update(v); } }));
   }
   reduce.addEventListener?.('change', () => location.reload());
+  /* ---------- Sharing a blog post: the system share sheet where there is one, and Copy link ---------- */
+  const shareButton = document.querySelector('[data-share]');
+  if (shareButton && navigator.share) {
+    shareButton.hidden = false;
+    shareButton.addEventListener('click', () => {
+      navigator.share({ title: shareButton.dataset.title, url: shareButton.dataset.url }).catch(() => {});
+    });
+  }
+  const copyButton = document.querySelector('[data-copy]');
+  const copyStatus = document.querySelector('[data-copy-status]');
+  if (copyButton && navigator.clipboard) {
+    copyButton.hidden = false;
+    copyButton.addEventListener('click', () => {
+      navigator.clipboard.writeText(copyButton.dataset.copy).then(() => {
+        copyButton.classList.add('done');
+        copyButton.title = 'Link copied';
+        copyButton.setAttribute('aria-label', 'Link copied');
+        if (copyStatus) copyStatus.textContent = 'Link copied';
+        setTimeout(() => {
+          copyButton.classList.remove('done');
+          copyButton.title = 'Copy link';
+          copyButton.setAttribute('aria-label', 'Copy link');
+          if (copyStatus) copyStatus.textContent = '';
+        }, 2000);
+      }).catch(() => {});
+    });
+  }
+
 })();
 
 // Counts sign-ups (not who) in Plausible, the site's cookie-free visit counter.

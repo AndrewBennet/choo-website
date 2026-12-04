@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" role="img" aria-label="A stopping train has timing points at Reading, Tilehurst, Pangbourne and Goring &amp; Streatley. A fast train to Didcot has only Reading and Goring &amp; Streatley here, so its leg runs past your spot between Tilehurst and Pangbourne.">
+<style>
+text{font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif;fill:#14213d}
+.soft{fill:#46526f}.small{font-size:13px}.label{font-size:15px}.bold{font-weight:700}
+.track{stroke:#69728a;stroke-width:5;fill:none;stroke-linecap:round}
+.thin{stroke:#69728a;stroke-width:1.5;fill:none}
+.dash{stroke:#46526f;stroke-width:1.5;fill:none;stroke-dasharray:5 5}
+.stop{fill:#14213d}.ring{fill:#fffbef;stroke:#178553;stroke-width:3}
+.go{fill:#178553}.gol{stroke:#178553;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pin{fill:#e2690a}.pinl{stroke:#e2690a;stroke-width:2;stroke-dasharray:4 4;fill:none}
+.red{fill:#d6342c}.green{fill:#22a35a}.post{stroke:#14213d;stroke-width:3}
+.train{fill:#178553}.traintext{fill:#ffffff;font-weight:700;font-size:13px}
+.berth{fill:#14213d;fill-opacity:.05;stroke:none}
+@media (prefers-color-scheme:dark){text{fill:#f6f1e1}.soft{fill:#b8c1da}.track,.thin{stroke:#8d97b3}.dash{stroke:#b8c1da}.stop{fill:#f6f1e1}.ring{fill:#0b1530;stroke:#63d89e}.go{fill:#63d89e}.gol{stroke:#63d89e}.pin{fill:#ffa24d}.pinl{stroke:#ffa24d}.post{stroke:#f6f1e1}.train{fill:#1b8f5a}.berth{fill:#f6f1e1}}
+/* Drawn narrow, as on a phone (an SVG shown as an image measures its own width): bigger text */
+@media (max-width:520px){.small{font-size:21px}.label{font-size:22px}.traintext{font-size:19px}.far{transform:translate(0,24px)}}
+</style>
+<text class="label bold" x="20" y="40">A stopping train</text>
+<path class="track" d="M60 70 H640"/>
+<circle class="stop" cx="60" cy="70" r="9"/><circle class="stop" cx="250" cy="70" r="9"/><circle class="stop" cx="450" cy="70" r="9"/><circle class="stop" cx="640" cy="70" r="9"/>
+<text class="label bold" x="20" y="150">A fast train to Didcot</text>
+<path class="track" d="M60 180 H640"/>
+<circle class="stop" cx="60" cy="180" r="9"/><circle class="stop" cx="640" cy="180" r="9"/>
+<path class="thin" d="M250 172 V188 M450 172 V188"/>
+<text class="small" x="60" y="105" text-anchor="middle">Reading</text>
+<text class="small" x="250" y="105" text-anchor="middle">Tilehurst</text>
+<text class="small" x="450" y="105" text-anchor="middle">Pangbourne</text>
+<text class="small far" x="668" y="105" text-anchor="end">Goring &amp; Streatley</text>
+<text class="small soft" x="250" y="210" text-anchor="middle">Tilehurst</text>
+<text class="small soft" x="450" y="210" text-anchor="middle">Pangbourne</text>
+<g transform="translate(350 64) scale(.8)"><path class="pin" d="M0 0 c-7 -9 -11 -14 -11 -20 a11 11 0 0 1 22 0 c0 6 -4 11 -11 20z"/><circle cx="0" cy="-20" r="4" fill="#fff"/></g>
+<g transform="translate(350 174) scale(.8)"><path class="pin" d="M0 0 c-7 -9 -11 -14 -11 -20 a11 11 0 0 1 22 0 c0 6 -4 11 -11 20z"/><circle cx="0" cy="-20" r="4" fill="#fff"/></g>
+<circle class="stop" cx="200" cy="238" r="6"/>
+<text class="small soft" x="214" y="243">a place in that train’s timetable</text>
+</svg>

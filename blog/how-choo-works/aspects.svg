@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 272" role="img" aria-label="Four-aspect signals behind a train: the signal just behind it shows red, the one before that a single yellow, the one before that double yellow, and the one before that green.">
+<style>
+text{font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif;fill:#14213d}
+.soft{fill:#46526f}.small{font-size:13px}.label{font-size:15px}.bold{font-weight:700}
+.track{stroke:#69728a;stroke-width:5;fill:none;stroke-linecap:round}
+.dash{stroke:#46526f;stroke-width:1.5;fill:none;stroke-dasharray:5 5}
+.head{fill:#14213d}.post{stroke:#14213d;stroke-width:3}
+.off{fill:#3a4257}.red{fill:#e0453c}.yellow{fill:#f2b81b}.green{fill:#2bb36a}
+.train{fill:#178553}.traintext{fill:#ffffff;font-weight:700;font-size:13px}
+.berth{fill:#14213d;fill-opacity:.05;stroke:none}.arrow{fill:#178553}
+@media (prefers-color-scheme:dark){text{fill:#f6f1e1}.soft{fill:#b8c1da}.track{stroke:#8d97b3}.dash{stroke:#b8c1da}.head{fill:#0a0f1d;stroke:#8d97b3;stroke-width:1.5}.post{stroke:#f6f1e1}.off{fill:#2a3045}.train{fill:#1b8f5a}.berth{fill:#f6f1e1}.arrow{fill:#63d89e}}
+.phone{display:none}
+/* Drawn narrow, as on a phone (an SVG shown as an image measures its own width): bigger text */
+@media (max-width:520px){.small{font-size:21px}.label{font-size:22px}.traintext{font-size:19px}.desk{display:none}.phone{display:inline}}
+</style>
+<!-- Sections between signals, alternately shaded -->
+<rect class="berth" x="60" y="152" width="130" height="22"/>
+<rect class="berth" x="320" y="152" width="130" height="22"/>
+<line class="track" x1="30" y1="163" x2="650" y2="163"/>
+<!-- The train, heading right, in the section beyond the red signal -->
+<rect class="train" x="500" y="149" width="112" height="28" rx="9"/>
+<text class="traintext" x="556" y="168" text-anchor="middle">2U44</text>
+<path class="arrow" d="M622 163 l-12 -8 v16 z" transform="translate(16 0)"/>
+<!-- Signals: posts and heads, each guarding the section to its right. A British four-aspect head, top to bottom: yellow, green, yellow, red. The top yellow is lit only for double yellow; the lower one for single and double yellow -->
+<g>
+  <line class="post" x1="60" y1="152" x2="60" y2="112"/>
+  <rect class="head" x="46" y="34" width="28" height="78" rx="7"/>
+  <circle class="off" cx="60" cy="50" r="7"/><circle class="green" cx="60" cy="66" r="7"/><circle class="off" cx="60" cy="82" r="7"/><circle class="off" cx="60" cy="98" r="7"/>
+</g>
+<g>
+  <line class="post" x1="190" y1="152" x2="190" y2="112"/>
+  <rect class="head" x="176" y="34" width="28" height="78" rx="7"/>
+  <circle class="yellow" cx="190" cy="50" r="7"/><circle class="off" cx="190" cy="66" r="7"/><circle class="yellow" cx="190" cy="82" r="7"/><circle class="off" cx="190" cy="98" r="7"/>
+</g>
+<g>
+  <line class="post" x1="320" y1="152" x2="320" y2="112"/>
+  <rect class="head" x="306" y="34" width="28" height="78" rx="7"/>
+  <circle class="off" cx="320" cy="50" r="7"/><circle class="off" cx="320" cy="66" r="7"/><circle class="yellow" cx="320" cy="82" r="7"/><circle class="off" cx="320" cy="98" r="7"/>
+</g>
+<g>
+  <line class="post" x1="450" y1="152" x2="450" y2="112"/>
+  <rect class="head" x="436" y="34" width="28" height="78" rx="7"/>
+  <circle class="off" cx="450" cy="50" r="7"/><circle class="off" cx="450" cy="66" r="7"/><circle class="off" cx="450" cy="82" r="7"/><circle class="red" cx="450" cy="98" r="7"/>
+</g>
+<!-- What each says, to a train coming up behind -->
+<text class="label bold" x="60" y="200" text-anchor="middle">Green</text>
+<text class="small soft" x="60" y="218" text-anchor="middle">clear ahead</text>
+<text class="label bold" x="190" y="200" text-anchor="middle">Double yellow</text>
+<text class="small soft" x="190" y="218" text-anchor="middle">next is yellow</text>
+<text class="label bold" x="320" y="200" text-anchor="middle">Yellow</text>
+<text class="small soft" x="320" y="218" text-anchor="middle">next is red</text>
+<text class="label bold" x="450" y="200" text-anchor="middle">Red</text>
+<text class="small soft desk" x="450" y="218" text-anchor="middle">stop: train ahead</text><text class="small soft phone" x="450" y="218" text-anchor="middle">stop</text>
+<text class="small soft desk" x="340" y="244" text-anchor="middle">A train coming up behind gets two sections’ warning to slow down before the red.</text>
+<text class="small soft phone" x="340" y="244" text-anchor="middle">A train coming up behind gets two sections’</text><text class="small soft phone" x="340" y="268" text-anchor="middle">warning to slow down before the red.</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="A signalling diagram, as signallers and OpenTrainTimes draw it: two lines through Tilehurst station with a crossover, numbered signals, and along each line its berth numbers, each with a box that shows the headcode of the train in it. Train 2U44 is in berth 1752 on the down line, arriving at Tilehurst, and 2U47 is in berth 1761 on the up line. Occupied track is lit red.">
+<style>
+text{font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif}
+.panel{fill:#101828}
+.line{stroke:#c9d1e3;stroke-width:4;fill:none;stroke-linecap:square}
+.busy{stroke:#ff4d3d;stroke-width:5;fill:none;stroke-linecap:square}
+.gap{stroke:#101828;stroke-width:3}
+.plat{fill:#2b3550}
+.platname{fill:#c9d1e3;font-size:13px;font-weight:700}
+.platlabel{fill:#8e9ab8;font-size:9.5px}
+.dir{fill:#8e9ab8;font-size:12px}
+.sig{stroke:#c9d1e3;stroke-width:2;fill:none}
+.lamp{fill:#22c46b}.lampr{fill:#ff4d3d}
+.signum{fill:#8e9ab8;font-size:10px}
+.berth{fill:#101828;stroke:#5c6888;stroke-width:1.5}
+.berthnum{fill:#8e9ab8;font-size:10px;font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.occupied{fill:#000000;stroke:#ffd23a;stroke-width:1.5}
+.head{fill:#ffd23a;font-size:12px;font-weight:700;font-family:ui-monospace,"SF Mono",Menlo,monospace}
+.caption{fill:#46526f;font-size:13px}
+@media (prefers-color-scheme:dark){.caption{fill:#b8c1da}}
+/* Drawn narrow, as on a phone (an SVG shown as an image measures its own width): bigger text */
+@media (max-width:520px){.platname{font-size:19px}.platlabel{font-size:14px}.dir{font-size:17px}.signum{font-size:15px}.berthnum{font-size:15px}.head{font-size:17px}.caption{font-size:20px}}
+</style>
+<rect class="panel" x="0" y="0" width="680" height="290" rx="14"/>
+<!-- Platforms at Tilehurst -->
+<rect class="plat" x="392" y="66" width="108" height="16" rx="3"/>
+<rect class="plat" x="392" y="218" width="108" height="16" rx="3"/>
+<text class="platname" x="446" y="56" text-anchor="middle">TILEHURST</text>
+<text class="platlabel" x="446" y="77.5" text-anchor="middle">platform</text>
+<text class="platlabel" x="446" y="229.5" text-anchor="middle">platform</text>
+<!-- Down line (trains left to right) and Up line (right to left) -->
+<path class="line" d="M24 110 H656"/>
+<path class="line" d="M24 190 H656"/>
+<!-- A crossover between them -->
+<path class="line" d="M232 110 L264 190"/>
+<!-- Track lit where trains are: 2U44 in 1752 (arriving), 2U47 in 1761 -->
+<path class="busy" d="M372 110 H520"/>
+<path class="busy" d="M120 190 H226"/>
+<!-- Track circuit joints, at each signal -->
+<g class="gap">
+  <path d="M120 103 V117"/><path d="M226 103 V117"/><path d="M372 103 V117"/><path d="M520 103 V117"/>
+  <path d="M120 183 V197"/><path d="M226 183 V197"/><path d="M372 183 V197"/><path d="M520 183 V197"/>
+</g>
+<text class="dir" x="30" y="100">Down →</text>
+<text class="dir" x="30" y="214">← Up</text>
+<!-- Signals: on the Down line facing right (above the line), on the Up line facing left (below) -->
+<g>
+  <path class="sig" d="M120 110 V92 H128"/><circle class="lamp" cx="133" cy="92" r="5"/><text class="signum" x="120" y="84" text-anchor="middle">D166</text>
+  <path class="sig" d="M226 110 V92 H234"/><circle class="lamp" cx="239" cy="92" r="5"/><text class="signum" x="226" y="84" text-anchor="middle">D162</text>
+  <path class="sig" d="M372 110 V92 H380"/><circle class="lampr" cx="385" cy="92" r="5"/><text class="signum" x="372" y="84" text-anchor="middle">D158</text>
+  <path class="sig" d="M520 110 V92 H528"/><circle class="lamp" cx="533" cy="92" r="5"/><text class="signum" x="520" y="84" text-anchor="middle">D152</text>
+  <path class="sig" d="M226 190 V208 H218"/><circle class="lampr" cx="213" cy="208" r="5"/><text class="signum" x="226" y="225" text-anchor="middle">D161</text>
+  <path class="sig" d="M372 190 V208 H364"/><circle class="lamp" cx="359" cy="208" r="5"/><text class="signum" x="372" y="225" text-anchor="middle">D157</text>
+  <path class="sig" d="M520 190 V208 H512"/><circle class="lamp" cx="507" cy="208" r="5"/><text class="signum" x="520" y="225" text-anchor="middle">D153</text>
+  <path class="sig" d="M640 190 V208 H632"/><circle class="lamp" cx="627" cy="208" r="5"/><text class="signum" x="640" y="225" text-anchor="middle">D149</text>
+</g>
+<!-- Berth numbers: above the Down line, below the Up line -->
+<g>
+  <text class="berthnum" x="174" y="103" text-anchor="middle">1762</text>
+  <text class="berthnum" x="299" y="103" text-anchor="middle">1758</text>
+  <text class="berthnum" x="446" y="103" text-anchor="middle">1752</text>
+  <text class="berthnum" x="588" y="103" text-anchor="middle">1748</text>
+  <text class="berthnum" x="174" y="205" text-anchor="middle">1761</text>
+  <text class="berthnum" x="299" y="205" text-anchor="middle">1757</text>
+  <text class="berthnum" x="446" y="205" text-anchor="middle">1753</text>
+  <text class="berthnum" x="588" y="205" text-anchor="middle">1749</text>
+</g>
+<!-- Berth boxes: each shows the headcode of the train in that berth, or nothing -->
+<g>
+  <rect class="berth" x="148" y="124" width="52" height="20" rx="3"/>
+  <rect class="berth" x="273" y="124" width="52" height="20" rx="3"/>
+  <rect class="occupied" x="420" y="124" width="52" height="20" rx="3"/><text class="head" x="446" y="138" text-anchor="middle">2U44</text>
+  <rect class="berth" x="562" y="124" width="52" height="20" rx="3"/>
+  <rect class="occupied" x="148" y="156" width="52" height="20" rx="3"/><text class="head" x="174" y="170" text-anchor="middle">2U47</text>
+  <rect class="berth" x="273" y="156" width="52" height="20" rx="3"/>
+  <rect class="berth" x="420" y="156" width="52" height="20" rx="3"/>
+  <rect class="berth" x="562" y="156" width="52" height="20" rx="3"/>
+</g>
+<text class="dir" x="340" y="262" text-anchor="middle">Small numbers are berths. A berth’s box shows the headcode of the train in it.</text>
+<text class="caption" x="340" y="316" text-anchor="middle">Not to scale: a diagram shows the order of signals and berths, not where they are.</text>
+</svg>

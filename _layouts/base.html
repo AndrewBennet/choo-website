@@ -21,7 +21,7 @@
   <link rel="apple-touch-icon" href="/assets/icon-180.png">
   <link rel="me" href="https://bsky.app/profile/choo.express">
   <link rel="me" href="https://x.com/ChooExpress">
-  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/styles.css?v={{ site.time | date: "%s" }}">
   <link rel="alternate" type="application/atom+xml" title="Choo blog" href="/blog/feed.xml">
   <!-- Privacy-friendly analytics by Plausible -->
   <script async src="https://plausible.io/js/pa-LrD-uwDfFSbtDMU3s_8GC.js"></script>
@@ -29,7 +29,7 @@
     window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
     plausible.init()
   </script>
-  <script src="/assets/site.js" defer></script>
+  <script src="/assets/site.js?v={{ site.time | date: "%s" }}" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
