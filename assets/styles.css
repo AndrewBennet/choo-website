@@ -148,6 +148,8 @@ main { flex: 1 0 auto; }
 .fine { font-size: .92rem; color: var(--ink-soft); }
 
 /* ---------- Sign-up form ---------- */
+/* The app links to #newsletter: clear the sticky 64px header and keep the line above the form in view. */
+#newsletter { scroll-margin-top: 120px; }
 .signup { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 1.6em auto 1em; max-width: 480px; }
 .signup input[type=email] {
   flex: 1 1 220px; min-width: 0; font: inherit; color: var(--ink); background: var(--surface);
